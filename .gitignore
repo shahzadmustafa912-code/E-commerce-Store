@@ -1,0 +1,8 @@
+!.env.example
+**/node_modules/
+**/build/
+**/dist/
+**/.cache/
+server/uploads/
+
+config.bat
